@@ -10,11 +10,11 @@ const navItems = [
   { href: "/contact", label: "Contact" },
 ];
 
-export default function HomeNav() {
+export default function NavLinks() {
   const pathname = usePathname();
 
   return (
-    <nav className="flex flex-wrap items-center gap-2">
+    <nav className="flex flex-wrap items-center gap-1.5">
       {navItems.map((item) => {
         const isActive =
           item.href === "/"
@@ -25,10 +25,10 @@ export default function HomeNav() {
           <Link
             key={item.href}
             href={item.href}
-            className={`rounded-lg px-3.5 py-2 text-sm font-medium transition ${
+            className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${
               isActive
                 ? "bg-slate-900 text-white"
-                : "text-slate-600 hover:bg-slate-200/70 hover:text-slate-900"
+                : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
             }`}
           >
             {item.label}

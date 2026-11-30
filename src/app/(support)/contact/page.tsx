@@ -1,12 +1,8 @@
 import ContactForm from "@/components/ContactForm";
-import HomeNav from "@/components/HomeNav";
 
 export default function ContactPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-10">
-      <div className="mb-6">
-        <HomeNav />
-      </div>
       <h1 className="text-3xl font-bold text-slate-900">Contact Us</h1>
       <p className="mt-2 text-slate-600">
         Have a question about an order or product? Reach out to the Kharidara
