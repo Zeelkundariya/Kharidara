@@ -1,4 +1,5 @@
 import Image from "next/image";
+import HomeNav from "@/components/HomeNav";
 
 const featuredHighlights = [
   {
@@ -24,15 +25,20 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <div className="mx-auto max-w-5xl px-6 py-12">
-        <div className="flex items-center gap-3">
-          <Image
-            src="/images/logo.svg"
-            alt={`${storeName} logo`}
-            width={44}
-            height={44}
-            priority
-          />
-          <span className="text-2xl font-bold tracking-tight">{storeName}</span>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <Image
+              src="/images/logo.svg"
+              alt={`${storeName} logo`}
+              width={44}
+              height={44}
+              priority
+            />
+            <span className="text-2xl font-bold tracking-tight">
+              {storeName}
+            </span>
+          </div>
+          <HomeNav />
         </div>
 
         <section className="mt-10 rounded-2xl bg-slate-900 px-8 py-12 text-white shadow-sm">

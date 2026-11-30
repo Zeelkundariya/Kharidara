@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HomeNav from "@/components/HomeNav";
 
 type ProductsPageProps = {
   searchParams: Promise<{
@@ -22,6 +23,9 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
 
   return (
     <div className="mx-auto max-w-5xl px-6 py-10">
+      <div className="mb-6">
+        <HomeNav />
+      </div>
       <h1 className="text-3xl font-bold text-slate-900">Products</h1>
       <p className="mt-2 text-slate-600">
         Browse all products available at Kharidara.
