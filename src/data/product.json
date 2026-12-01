@@ -1,0 +1,295 @@
+[
+  {
+    "id": "101",
+    "name": "boAt Airdopes 141 ANC Wireless Earbuds",
+    "description": "Active noise-canceling TWS earbuds with 42-hour playback, ENx mic technology, and ASAP fast charge.",
+    "price": 1499,
+    "category": "electronics",
+    "subCategory": "earphone",
+    "brand": "boAt",
+    "stock": 40,
+    "rating": 4.6,
+    "imageUrl": "/images/products/boat-earbuds.jpg",
+    "variants": [
+      { "id": "101-blk", "color": "Matte Black", "price": 1499, "stock": 25 },
+      { "id": "101-wht", "color": "Pearl White", "price": 1599, "stock": 15 }
+    ]
+  },
+  {
+    "id": "102",
+    "name": "Lava Agni 5G Smartphone",
+    "description": "Indian-engineered 5G smartphone featuring a 120Hz AMOLED display, 64MP quad camera, and 66W superfast charging.",
+    "price": 16999,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Lava",
+    "stock": 18,
+    "rating": 4.5,
+    "imageUrl": "/images/products/lava-mobile.jpg",
+    "variants": [
+      { "id": "102-128", "color": "Mulberry Dark", "size": "128GB", "price": 16999, "stock": 10 },
+      { "id": "102-256", "color": "Obsidian Black", "size": "256GB", "price": 18999, "stock": 8 }
+    ]
+  },
+  {
+    "id": "103",
+    "name": "JioBook Cloud 11 Ultrabook",
+    "description": "Ultra-light 990g laptop built for students and everyday productivity with all-day battery and 4G connectivity.",
+    "price": 14499,
+    "category": "electronics",
+    "subCategory": "laptop",
+    "brand": "JioBook",
+    "stock": 14,
+    "rating": 4.3,
+    "imageUrl": "/images/products/jiobook-laptop.jpg",
+    "variants": [
+      { "id": "103-slv", "color": "Silver", "size": "64GB", "price": 14499, "stock": 14 }
+    ]
+  },
+  {
+    "id": "104",
+    "name": "Fabindia Handloom Cotton Kurta",
+    "description": "Breathable pure handspun cotton kurta crafted by Indian artisans, ideal for festive and everyday wear.",
+    "price": 1899,
+    "category": "fashion",
+    "subCategory": "kurta",
+    "brand": "Fabindia",
+    "stock": 32,
+    "rating": 4.7,
+    "imageUrl": "/images/products/fabindia-kurta.jpg",
+    "variants": [
+      { "id": "104-m", "color": "Royal Mulberry", "size": "M", "price": 1899, "stock": 12 },
+      { "id": "104-l", "color": "Royal Mulberry", "size": "L", "price": 1899, "stock": 20 }
+    ]
+  },
+  {
+    "id": "105",
+    "name": "Biba Embroidered Festive Kurta Set",
+    "description": "Three-piece embroidered cotton-silk kurta with churidar and woven dupatta in warm festive tones.",
+    "price": 3499,
+    "category": "fashion",
+    "subCategory": "ethnic",
+    "brand": "Biba",
+    "stock": 22,
+    "rating": 4.8,
+    "imageUrl": "/images/products/biba-ethnic.jpg",
+    "variants": [
+      { "id": "105-s", "color": "Tuscan Apricot", "size": "S", "price": 3499, "stock": 10 },
+      { "id": "105-m", "color": "Tuscan Apricot", "size": "M", "price": 3499, "stock": 12 }
+    ]
+  },
+  {
+    "id": "106",
+    "name": "Woodland Camel Leather Casual Shoes",
+    "description": "Genuine nubuck leather outdoor shoes with high-grip rubber outsole built for rugged Indian terrains.",
+    "price": 3295,
+    "category": "fashion",
+    "subCategory": "shoes",
+    "brand": "Woodland",
+    "stock": 26,
+    "rating": 4.6,
+    "imageUrl": "/images/products/woodland-shoes.jpg",
+    "variants": [
+      { "id": "106-8", "color": "Camel Tan", "size": "UK 8", "price": 3295, "stock": 13 },
+      { "id": "106-9", "color": "Camel Tan", "size": "UK 9", "price": 3295, "stock": 13 }
+    ]
+  },
+  {
+    "id": "107",
+    "name": "Safari Seek 35L Travel Backpack",
+    "description": "Water-resistant multi-compartment laptop backpack with padded straps and terracotta accents.",
+    "price": 1299,
+    "category": "accessories",
+    "subCategory": "backpack",
+    "brand": "Safari",
+    "stock": 45,
+    "rating": 4.4,
+    "imageUrl": "/images/products/safari-backpack.jpg",
+    "variants": [
+      { "id": "107-chr", "color": "Charcoal & Terracotta", "price": 1299, "stock": 45 }
+    ]
+  },
+  {
+    "id": "108",
+    "name": "Fastrack Polarized Aviator Sunglasses",
+    "description": "UV400-protected polarized lenses set in a lightweight metallic aviator frame for sunny commutes.",
+    "price": 999,
+    "category": "accessories",
+    "subCategory": "sunglasses",
+    "brand": "Fastrack",
+    "stock": 38,
+    "rating": 4.5,
+    "imageUrl": "/images/products/fastrack-sunglasses.jpg",
+    "variants": [
+      { "id": "108-gld", "color": "Gold & Brown", "price": 999, "stock": 38 }
+    ]
+  },
+  {
+    "id": "109",
+    "name": "Milton Hammered Pure Copper Bottle (1L)",
+    "description": "Traditional handcrafted 100% pure copper water bottle designed for daily Ayurvedic hydration.",
+    "price": 849,
+    "category": "home",
+    "subCategory": "kitchen",
+    "brand": "Milton",
+    "stock": 50,
+    "rating": 4.8,
+    "imageUrl": "/images/products/milton-copper-bottle.jpg",
+    "variants": [
+      { "id": "109-1l", "color": "Pure Copper", "size": "1 Litre", "price": 849, "stock": 50 }
+    ]
+  },
+  {
+    "id": "110",
+    "name": "Nivia Storm Size 5 Match Football",
+    "description": "Hand-stitched waterproof rubberized synthetic football built for all-weather Indian grounds.",
+    "price": 699,
+    "category": "sports",
+    "subCategory": "fitness",
+    "brand": "Nivia",
+    "stock": 35,
+    "rating": 4.4,
+    "imageUrl": "/images/products/nivia-football.jpg",
+    "variants": [
+      { "id": "110-5", "color": "Classic Black & White", "size": "Size 5", "price": 699, "stock": 35 }
+    ]
+  },
+  {
+    "id": "111",
+    "name": "Boldfit Cork Alignment Yoga Mat",
+    "description": "Eco-friendly non-slip natural cork and TPE 6mm yoga mat with laser alignment lines and carry strap.",
+    "price": 1399,
+    "category": "sports",
+    "subCategory": "yoga",
+    "brand": "Boldfit",
+    "stock": 25,
+    "rating": 4.7,
+    "imageUrl": "/images/products/boldfit-yogamat.jpg",
+    "variants": [
+      { "id": "111-crk", "color": "Natural Cork & Plum", "size": "6mm", "price": 1399, "stock": 25 }
+    ]
+  },
+  {
+    "id": "112",
+    "name": "Noise ColorFit Pro 5 Smart Watch",
+    "description": "1.85-inch curved AMOLED smartwatch with Bluetooth calling, SpO2 monitoring, and 100+ sports modes.",
+    "price": 2799,
+    "category": "accessories",
+    "subCategory": "watch",
+    "brand": "Noise",
+    "stock": 30,
+    "rating": 4.6,
+    "imageUrl": "/images/products/noise-watch.jpg",
+    "variants": [
+      { "id": "112-plm", "color": "Plum Black", "price": 2799, "stock": 18 },
+      { "id": "112-slv", "color": "Metallic Charcoal", "price": 2999, "stock": 12 }
+    ]
+  },
+  {
+    "id": "113",
+    "name": "Titan Raga Pearl Analog Watch",
+    "description": "Signature rose-gold Milanese mesh analog timepiece featuring an iridescent mother-of-pearl dial.",
+    "price": 4299,
+    "category": "accessories",
+    "subCategory": "watch",
+    "brand": "Titan",
+    "stock": 16,
+    "rating": 4.9,
+    "imageUrl": "/images/products/titan-watch.jpg",
+    "variants": [
+      { "id": "113-rg", "color": "Rose Gold", "price": 4299, "stock": 16 }
+    ]
+  },
+  {
+    "id": "114",
+    "name": "Prestige Electric Chai & Coffee Kettle",
+    "description": "1.5L brushed stainless steel cordless electric kettle with 1500W rapid boil and auto cut-off.",
+    "price": 1099,
+    "category": "home",
+    "subCategory": "kitchen",
+    "brand": "Prestige",
+    "stock": 34,
+    "rating": 4.6,
+    "imageUrl": "/images/products/prestige-kettle.jpg",
+    "variants": [
+      { "id": "114-stl", "color": "Brushed Steel", "size": "1.5L", "price": 1099, "stock": 34 }
+    ]
+  },
+  {
+    "id": "115",
+    "name": "Jaipuri Handblock Cotton Bedsheet Set",
+    "description": "King-size 100% pure cotton Rajasthani Sanganeri block-printed bedsheet with 2 matching pillow covers.",
+    "price": 1599,
+    "category": "home",
+    "subCategory": "decor",
+    "brand": "JaipurCraft",
+    "stock": 28,
+    "rating": 4.7,
+    "imageUrl": "/images/products/jaipuri-bedsheet.jpg",
+    "variants": [
+      { "id": "115-kng", "color": "Terracotta & Indigo", "size": "King Size", "price": 1599, "stock": 28 }
+    ]
+  },
+  {
+    "id": "116",
+    "name": "Manyavar Jacquard Silk Nehru Jacket",
+    "description": "Tailored royal mulberry jacquard silk Nehru jacket with mandarin collar and antique brass buttons.",
+    "price": 2999,
+    "category": "fashion",
+    "subCategory": "kurta",
+    "brand": "Manyavar",
+    "stock": 20,
+    "rating": 4.8,
+    "imageUrl": "/images/products/manyavar-jacket.jpg",
+    "variants": [
+      { "id": "116-m", "color": "Royal Mulberry", "size": "M", "price": 2999, "stock": 10 },
+      { "id": "116-l", "color": "Royal Mulberry", "size": "L", "price": 2999, "stock": 10 }
+    ]
+  },
+  {
+    "id": "117",
+    "name": "Bata Red Label Tan Leather Loafers",
+    "description": "Polished tan leather slip-on penny loafers with cushioned footbed for formal and smart-casual wear.",
+    "price": 2199,
+    "category": "fashion",
+    "subCategory": "shoes",
+    "brand": "Bata",
+    "stock": 24,
+    "rating": 4.5,
+    "imageUrl": "/images/products/bata-loafers.jpg",
+    "variants": [
+      { "id": "117-8", "color": "Polished Tan", "size": "UK 8", "price": 2199, "stock": 12 },
+      { "id": "117-9", "color": "Polished Tan", "size": "UK 9", "price": 2199, "stock": 12 }
+    ]
+  },
+  {
+    "id": "118",
+    "name": "Zebronics Mechanical Gaming Keyboard",
+    "description": "Compact 65% mechanical keyboard with tactile switches, matte black keycaps, and subtle RGB underglow.",
+    "price": 2499,
+    "category": "electronics",
+    "subCategory": "laptop",
+    "brand": "Zebronics",
+    "stock": 29,
+    "rating": 4.6,
+    "imageUrl": "/images/products/zebronics-keyboard.jpg",
+    "variants": [
+      { "id": "118-blk", "color": "Matte Black RGB", "price": 2499, "stock": 29 }
+    ]
+  },
+  {
+    "id": "119",
+    "name": "Strauss Adjustable Dumbbell Set (10kg)",
+    "description": "Pair of adjustable matte-black and brushed-chrome fitness dumbbells ideal for home strength workouts.",
+    "price": 1799,
+    "category": "sports",
+    "subCategory": "fitness",
+    "brand": "Strauss",
+    "stock": 19,
+    "rating": 4.7,
+    "imageUrl": "/images/products/strauss-dumbbells.jpg",
+    "variants": [
+      { "id": "119-10", "color": "Black & Chrome", "size": "10kg Pair", "price": 1799, "stock": 19 }
+    ]
+  }
+]
