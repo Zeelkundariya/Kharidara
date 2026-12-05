@@ -9,7 +9,7 @@ export default function BackButton() {
     <button
       type="button"
       onClick={() => router.back()}
-      className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+      className="rounded-xl border border-[#E8DFDC] bg-white px-4 py-2 text-sm font-semibold text-[#24181B] transition hover:border-[#4A1525] hover:text-[#4A1525]"
     >
       Go Back
     </button>
