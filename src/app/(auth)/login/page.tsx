@@ -10,10 +10,6 @@ export default async function LoginPage() {
     redirect("/dashboard");
   }
 
-  const googleEnabled = Boolean(
-    process.env.AUTH_GOOGLE_ID && process.env.AUTH_GOOGLE_SECRET
-  );
-
   return (
     <div className="mx-auto max-w-5xl px-6 py-10 sm:py-14">
       <div className="grid overflow-hidden rounded-3xl border border-[#E8DFDC] bg-white shadow-sm md:grid-cols-12">
@@ -64,7 +60,7 @@ export default async function LoginPage() {
               </div>
             }
           >
-            <LoginForm googleEnabled={googleEnabled} />
+            <LoginForm />
           </Suspense>
         </div>
       </div>

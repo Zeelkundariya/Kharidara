@@ -1,5 +1,26 @@
+import fs from "node:fs";
+import path from "node:path";
 import mongoose from "mongoose";
 import bcrypt from "bcryptjs";
+
+function loadEnvLocal() {
+  const envPath = path.join(process.cwd(), ".env.local");
+  if (!fs.existsSync(envPath)) return;
+  const lines = fs.readFileSync(envPath, "utf8").split(/\r?\n/);
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    const eqIndex = trimmed.indexOf("=");
+    if (eqIndex === -1) continue;
+    const key = trimmed.slice(0, eqIndex).trim();
+    const val = trimmed.slice(eqIndex + 1).trim().replace(/^["']|["']$/g, "");
+    if (!process.env[key]) {
+      process.env[key] = val;
+    }
+  }
+}
+
+loadEnvLocal();
 
 const mongoUri =
   process.env.MONGODB_URI ||
@@ -14,54 +35,19 @@ const userSchema = new mongoose.Schema(
     role: { type: String, enum: ["USER", "ADMIN"], default: "USER" },
     provider: {
       type: String,
-      enum: ["credentials", "google"],
+      enum: ["credentials"],
       default: "credentials",
     },
   },
   { timestamps: true }
 );
 
-const orderSchema = new mongoose.Schema(
-  {
-    userId: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "User",
-      required: true,
-    },
-    items: [
-      {
-        productId: String,
-        name: String,
-        price: Number,
-        quantity: Number,
-      },
-    ],
-    shippingAddress: {
-      fullName: String,
-      email: String,
-      phone: String,
-      addressLine: String,
-      city: String,
-      postalCode: String,
-    },
-    totalAmount: Number,
-    status: {
-      type: String,
-      enum: ["pending", "paid", "shipped", "delivered"],
-      default: "pending",
-    },
-  },
-  { timestamps: true }
-);
-
 const User = mongoose.models.User || mongoose.model("User", userSchema);
-const Order = mongoose.models.Order || mongoose.model("Order", orderSchema);
 
-async function resetAndInitAdmin() {
+async function initAdmin() {
   await mongoose.connect(mongoUri);
 
-  // Remove any previously seeded demo customer accounts and demo orders
-  await Order.deleteMany({});
+  // Remove any previously seeded demo customer accounts (preserve real users & orders)
   await User.deleteMany({
     email: {
       $in: [
@@ -86,11 +72,11 @@ async function resetAndInitAdmin() {
     { upsert: true, returnDocument: "after" }
   );
 
-  console.log("Cleared demo users/orders and ensured Admin account exists.");
+  console.log("Admin account ensured successfully.");
   await mongoose.disconnect();
 }
 
-resetAndInitAdmin().catch((err) => {
+initAdmin().catch((err) => {
   console.error("Database init failed:", err);
   process.exit(1);
 });

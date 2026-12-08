@@ -25,7 +25,7 @@ const userSchema = new Schema(
     },
     provider: {
       type: String,
-      enum: ["credentials", "google"],
+      enum: ["credentials"],
       default: "credentials",
     },
   },

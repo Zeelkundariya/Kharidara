@@ -1,6 +1,5 @@
 import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
-import Google from "next-auth/providers/google";
 import { verifyPassword } from "@/lib/auth/password";
 import { UserModel } from "@/lib/db/models/User";
 import { connectDB } from "@/lib/db/mongoose";
@@ -57,35 +56,8 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         };
       },
     }),
-    Google({
-      clientId: process.env.AUTH_GOOGLE_ID || "",
-      clientSecret: process.env.AUTH_GOOGLE_SECRET || "",
-    }),
   ],
   callbacks: {
-    async signIn({ user, account }) {
-      if (account?.provider === "google" && user.email) {
-        await connectDB();
-        const existing = await UserModel.findOne({
-          email: user.email.toLowerCase(),
-        });
-
-        if (!existing) {
-          const created = await UserModel.create({
-            name: user.name || "Google User",
-            email: user.email.toLowerCase(),
-            role: "USER",
-            provider: "google",
-          });
-          user.id = String(created._id);
-          user.role = "USER";
-        } else {
-          user.id = String(existing._id);
-          user.role = (existing.role as UserRole) || "USER";
-        }
-      }
-      return true;
-    },
     async jwt({ token, user }) {
       if (user) {
         token.id = user.id;
